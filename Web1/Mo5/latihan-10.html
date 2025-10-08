@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>Seleksi If-Else</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var input = prompt("Nilai (0-100): ", "0");
+            var nilai = parseInt(input, 10);
+            
+            if (isNaN(nilai)) {
+                nilai = 0; 
+            } else if (nilai < 0) {
+                nilai = 0;
+            } else if (nilai > 100) {
+                nilai = 100;
+            }
+            
+            var hasil = "";
+            if (nilai >= 60) {
+                hasil = "Lulus";
+            } else {
+                hasil = "Tidak Lulus";
+            }
+            
+            document.write("Nilai Anda : " + nilai);
+            document.write("<br/>");
+            document.write("Anda " + hasil);
+        </script>
+    </body>
+</html>

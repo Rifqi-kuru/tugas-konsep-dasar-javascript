@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Struktur Perulangan For</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var jumlah = prompt("Masukkan jumlah pengulangan: ", "0");
+        jumlah = parseInt(jumlah, 10);
+
+        if (isNaN(jumlah) || jumlah < 0) {
+            document.write("Input tidak valid!");
+        } else {
+            for (var i = 1; i <= jumlah; i++) {
+                document.write(i + ". Sampai jumpa kembali<br/>");
+            }
+        }
+    </script>
+</body>
+</html>
